@@ -1,0 +1,1 @@
+© 2020 Papa Manu Softwares, Inc.
